@@ -23,54 +23,104 @@
   <meta name="twitter:description" content="Independent TEMPEST &amp; RF side-channel research (featured twice in UK NCSC CTO Weekly Briefing, Hackaday, RTL-SDR.com) and open-source amateur radio tools.">
 
   <!-- Structured Data (JSON-LD) for Google Knowledge Graph & AI Overview -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Efe Işık",
-    "alternateName": "TA1EEI",
-    "url": "https://ta1eei.github.io/",
-    "mainEntityOfPage": "https://ta1eei.github.io/",
-    "jobTitle": "Independent RF & Hardware Security Researcher",
-    "description": "Independent RF and hardware security researcher specializing in TEMPEST electromagnetic side-channel analysis, browser-based RF covert channels, and open-source amateur radio software. Featured twice in the UK NCSC CTO Weekly Briefing, Hackaday, and RTL-SDR.com.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Istanbul",
-      "addressCountry": "TR"
-    },
-    "knowsAbout": [
-      "TEMPEST",
-      "Electromagnetic Side-Channel Analysis",
-      "Hardware Security",
-      "RF Security",
-      "Electromagnetic Compatibility (EMC)",
-      "Amateur Radio",
-      "Web Audio API",
-      "C++",
-      "Qt"
-    ],
-    "identifier": [
-      {
-        "@type": "PropertyValue",
-        "propertyID": "ORCID",
-        "value": "0009-0001-1628-2183"
-      },
-      {
-        "@type": "PropertyValue",
-        "propertyID": "Amateur Radio Callsign",
-        "value": "TA1EEI"
+ <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://ta1eei.github.io/#profilepage",
+      "url": "https://ta1eei.github.io/",
+      "name": "Efe Işık (TA1EEI) — Independent RF & Hardware Security Researcher",
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "https://ta1eei.github.io/#person"
       }
-    ],
-    "sameAs": [
-      "https://github.com/TA1EEI",
-      "https://www.linkedin.com/in/efeisik-ta1eei",
-      "https://orcid.org/0009-0001-1628-2183",
-      "https://scholar.google.com/citations?user=EAk7lNwAAAAJ",
-      "https://www.qrz.com/db/TA1EEI"
-    ]
-  }
-  </script>
-
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ta1eei.github.io/#person",
+      "name": "Efe Işık",
+      "alternateName": [
+        "TA1EEI",
+        "Efe Isik"
+      ],
+      "url": "https://ta1eei.github.io/",
+      "mainEntityOfPage": {
+        "@id": "https://ta1eei.github.io/#profilepage"
+      },
+      "jobTitle": "Independent RF & Hardware Security Researcher",
+      "description": "Independent RF and hardware security researcher specializing in TEMPEST electromagnetic side-channel analysis, browser-based RF covert channels, and open-source amateur radio software. Featured twice in the UK NCSC CTO Weekly Briefing, Hackaday, and RTL-SDR.com.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Istanbul",
+        "addressCountry": "TR"
+      },
+      "knowsAbout": [
+        "TEMPEST",
+        "Electromagnetic Side-Channel Analysis",
+        "Hardware Security",
+        "RF Security",
+        "Electromagnetic Compatibility (EMC)",
+        "Amateur Radio",
+        "Web Audio API",
+        "C++",
+        "Qt"
+      ],
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0009-0001-1628-2183"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Amateur Radio Callsign",
+          "value": "TA1EEI"
+        }
+      ],
+      "sameAs": [
+        "https://github.com/TA1EEI",
+        "https://www.linkedin.com/in/efeisik-ta1eei",
+        "https://orcid.org/0009-0001-1628-2183",
+        "https://scholar.google.com/citations?user=EAk7lNwAAAAJ",
+        "https://www.qrz.com/db/TA1EEI",
+        "https://www.instagram.com/efestappen_/"
+      ],
+      "subjectOf": [
+        {
+          "@type": "Article",
+          "name": "Get Your Monitor Transmitting VHF With A Browser Tool",
+          "url": "https://hackaday.com/2026/08/30/get-your-monitor-transmitting-vhf-with-a-browser-tool/",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Hackaday"
+          }
+        },
+        {
+          "@type": "Article",
+          "name": "ClassD-VHF-Transmitter-Web: Turning Phone and PC Speaker Amplifiers into VHF Morse Transmitters from a Web Browser",
+          "url": "https://www.rtl-sdr.com/classd-vhf-transmitter-web-turning-phone-and-pc-speaker-amplifiers-into-vhf-morse-transmitters-from-a-web-browser/",
+          "publisher": {
+            "@type": "Organization",
+            "name": "RTL-SDR.com"
+          }
+        },
+        {
+          "@type": "Article",
+          "name": "UK NCSC CTO Weekly Briefing — ClassD-VHF-Transmitter-Web",
+          "url": "https://ctoatncsc.substack.com/i/228972614/classd-vhf-transmitter-web-browser-based-audio-to-vhf-covert-channel",
+          "publisher": {
+            "@type": "Organization",
+            "name": "UK NCSC CTO Weekly Briefing"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+  
   <style>
     :root {
       --bg: #0d1117;
@@ -82,7 +132,7 @@
       --tag-bg: #21262d;
       --tag-border: #363b42;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+- { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       background-color: var(--bg);
       color: var(--text);
@@ -512,3 +562,4 @@
 
 </body>
 </html>
+
